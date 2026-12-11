@@ -1,5 +1,8 @@
 # exam-grading-system
 
+[![CI](https://github.com/iwang-1/exam-grading-system/actions/workflows/ci.yml/badge.svg)](https://github.com/iwang-1/exam-grading-system/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
+
 An exam manager in Java: exams with true/false, multiple-choice and fill-in-the-blank questions, students, scoring, grade reports and course letter grades.
 
 ```bash
